@@ -66,6 +66,8 @@ public class ControleFinanceiro {
                     else {
                         saldo = saldo - valorDespesa;
                         totalDespesas = totalDespesas + valorDespesa;
+                        historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
+                        System.out.println("Despesa paga com sucesso!");
                         }
                     // Arrume 2: Faça duas validações antes de pagar:
                         // 1) Se 'valorDespesa' <= 0, avise que o valor é inválido.
@@ -81,7 +83,6 @@ public class ControleFinanceiro {
                     System.out.print("Nome da meta: ");
                     nomeMeta = scanner.nextLine();
 
-                    System.out.print("Valor objetivo da meta: R$ ");
                     double valorMeta = scanner.nextDouble();
                     scanner.nextLine(); // Limpa o ENTER do teclado
 
