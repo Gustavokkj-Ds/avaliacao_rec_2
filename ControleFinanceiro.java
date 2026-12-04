@@ -59,6 +59,13 @@ public class ControleFinanceiro {
                     double valorDespesa = scanner.nextDouble();
                     scanner.nextLine(); // Limpa o ENTER do teclado
                     
+                    if(valorDespesa <= 0) {
+                        System.out.println("Valor inválido");
+                    } 
+                    else {
+                        saldo = saldo - valorDespesa;
+                        totalDespesas = totalDespesas + valorDespesa;
+                        }
                     // Arrume 2: Faça duas validações antes de pagar:
                         // 1) Se 'valorDespesa' <= 0, avise que o valor é inválido.
                         // 2) Se 'valorDespesa' > 'saldo', avise que o saldo é insuficiente.
