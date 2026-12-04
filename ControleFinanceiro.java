@@ -44,7 +44,8 @@ public class ControleFinanceiro {
                     if(valorReceita <= 0) {
                         System.out.println("saldo insuficiente"); }
                     else { 
-                        valorReceita = saldo + totalReceitas;
+                        saldo = saldo + valorReceita;
+                        totalReceitas = totalReceitas + valorReceita;
                         System.out.println("concluido com sucesso");
                     }
 
@@ -61,7 +62,7 @@ public class ControleFinanceiro {
                     
                     if(valorDespesa <= 0) {
                         System.out.println("Valor inválido");
-                    } 
+                    } else if(valorDespesa > saldo) { System.out.println("Saldo Insuficiente"); }
                     else {
                         saldo = saldo - valorDespesa;
                         totalDespesas = totalDespesas + valorDespesa;
