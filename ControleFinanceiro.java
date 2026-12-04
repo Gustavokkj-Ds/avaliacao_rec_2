@@ -58,7 +58,7 @@ public class ControleFinanceiro {
                     System.out.print("Valor da despesa: R$ ");
                     double valorDespesa = scanner.nextDouble();
                     scanner.nextLine(); // Limpa o ENTER do teclado
-
+                    
                     // Arrume 2: Faça duas validações antes de pagar:
                         // 1) Se 'valorDespesa' <= 0, avise que o valor é inválido.
                         // 2) Se 'valorDespesa' > 'saldo', avise que o saldo é insuficiente.
@@ -77,6 +77,12 @@ public class ControleFinanceiro {
                     double valorMeta = scanner.nextDouble();
                     scanner.nextLine(); // Limpa o ENTER do teclado
 
+                    if(valorMeta <= 0) {
+                        System.out.println("Meta inválida");
+                    } else {
+                        objetivoMeta = objetivoMeta + valorMeta;
+                        System.out.println("meta definida com sucesso");                        
+                        }
                     // Arrume 3: Se 'valorMeta' <= 0, mostre erro.
                         // Senão, guarde 'valorMeta' na variável 'objetivoMeta' e mostre mensagem de sucesso.
 
